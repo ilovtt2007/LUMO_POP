@@ -1,0 +1,6 @@
+{
+  "name": "루모 팝 (LUMO POP)",
+  "description": "15초 만에 완성되는 초슬림 캡슐 커피머신 루모 팝(LUMO POP) 제품 소개 및 얼리버드 사전예약 페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
